@@ -1,0 +1,6 @@
+{
+  "name": "VYRO",
+  "description": "Minimalist Telegram Mini App featuring server-validated mining, boosts, daily streaks, Telegram channel verification, referrals, free events, and a top 100 leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
